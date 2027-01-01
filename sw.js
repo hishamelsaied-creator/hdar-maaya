@@ -1,4 +1,4 @@
-const C='hdar-v6',A='hdar-aud',F=['./','ma.json?v=6','manifest.webmanifest','icon-192.png','lalezar.woff2','vazirmatn.woff2'];
+const C='hdar-v7',A='hdar-aud',F=['./','ma.json?v=7','manifest.webmanifest','icon-192.png','lalezar.woff2','vazirmatn.woff2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('hdar-')&&x!==C&&x!==A).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;
