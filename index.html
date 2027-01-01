@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#c9202f">
 <title>هضر معايا</title>
-<meta name="claude:search" content="أبلكيشن لتعلم الدارجة المغربية للمصريين، بتسجيلات أصوات مغربية حقيقية. Language learning app for Moroccan Darija with real native recordings: twenty-four taxi stops of short lessons, listening and sentence building exercises, spaced review, a phrase dictionary and a practice chat. Petit-taxi red, white and green, right to left. Like a small Duolingo for Darija.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;600;800&display=swap">
+<meta name="claude:search" content="أبلكيشن لتعلم الدارجة المغربية للمصريين، بتسجيلات أصوات مغربية حقيقية. Language learning app for Moroccan Darija with real native recordings: twenty-eight taxi stops of short lessons, listening and sentence building exercises, spaced review, a phrase dictionary and a practice chat. Petit-taxi red, white and green, right to left. Like a small Duolingo for Darija.">
 <style>
+@font-face{font-family:Lalezar;src:url(lalezar.woff2);font-display:swap}@font-face{font-family:Vazirmatn;src:url(vazirmatn.woff2);font-weight:100 900;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1c0d0f);--ink:light-dark(#2b0d10,#ffeeec);--soft:light-dark(#75484c,#d9a9a9);--line:light-dark(#f0d3d1,#4c272a);--tint:light-dark(#fff0ee,#2d1517);--red:#c9202f;--green:light-dark(#0a6b4a,#5fd3a6);--greenbg:light-dark(#dff5eb,#123a2c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}
@@ -24,17 +24,17 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;min-heigh
 main{padding-bottom:92px}.wrap{max-width:760px;margin:auto;padding:0 16px}
 .hero{background:var(--red);color:#fff;overflow:hidden}.hero h1{font-size:clamp(40px,10vw,52px);line-height:1.1;padding-top:22px}.hero .wrap{display:flow-root}
 .hero button{margin:14px 0 4px;background:#fff;border-color:#fff;color:#a01321;min-width:min(100%,280px)}
-.scene{width:100%;max-width:1100px;margin:auto}.car{animation:go 1.2s ease-out}@keyframes go{from{transform:translateX(160px)}}
+.hero .ghost{background:none;color:#fff;border-color:#ffffffa0;margin-top:8px}.scene{width:100%;max-width:1100px;margin:auto}.car{animation:go 1.2s ease-out}@keyframes go{from{transform:translateX(160px)}}
 .nums{display:flex;flex-wrap:wrap;gap:4px 24px;padding:18px 0 4px}.nums b{font:400 28px/1 Lalezar,Vazirmatn,sans-serif;color:var(--red);margin-inline-end:6px}:root[data-theme=dark] .nums b{color:#ff8d8d}
-.road{list-style:none;margin:14px 0 0;padding:0;border-inline-start:6px solid var(--line);margin-inline-start:13px}
+.sw{display:flex;gap:14px;align-items:center;padding:12px 0}.sw p{color:var(--soft);font-size:15px}.sw button{flex:none;width:64px;height:44px;padding:0;border:0;background:none;position:relative}.sw button::before{content:"";position:absolute;inset:6px 0;border-radius:20px;background:#9a7a7c}.sw i{position:absolute;top:10px;inset-inline-start:4px;width:24px;height:24px;border-radius:50%;background:#fff;transition:inset-inline-start .15s}.sw [aria-checked=true]::before{background:#0a6b4a}.sw [aria-checked=true] i{inset-inline-start:36px}.road{list-style:none;margin:14px 0 0;padding:0;border-inline-start:6px solid var(--line);margin-inline-start:13px}
 .road li{position:relative;padding:0 22px 12px 0}.road li::before{content:"";position:absolute;inset-inline-start:-17px;top:22px;width:28px;height:28px;border-radius:50%;background:var(--bg);border:6px solid var(--line)}
 .road .on::before{border-color:var(--red)}.road .done::before{border-color:var(--green);background:var(--green)}
-.road button{width:100%;text-align:start;padding:10px 16px;display:grid;gap:0 12px;grid-template-columns:minmax(0,1fr) auto;align-items:center}.road .ma{font-size:25px}.road small{font-size:14px;font-weight:400;color:var(--soft)}.road .n{font-size:14px;color:var(--soft)}
+.road button{width:100%;text-align:start;padding:10px 16px;display:grid;gap:0 12px;grid-template-columns:minmax(0,1fr) auto;align-items:center}.road .ma{font-size:25px}.road .tst{display:block;width:auto;min-height:44px;margin-top:4px;border:0;padding:4px 12px;color:var(--hot,#b8202e);text-decoration:underline;text-underline-offset:4px;font-size:15px}:root .road .tst{color:light-dark(#b3182a,#ff9a9a)}.road small{font-size:14px;font-weight:400;color:var(--soft)}.road .n{font-size:14px;color:var(--soft)}
 nav{position:fixed;inset-inline:0;bottom:0;background:var(--bg);border-top:2px solid var(--line);display:flex;justify-content:center;z-index:5;padding-bottom:env(safe-area-inset-bottom,0)}
 nav button{flex:0 1 170px;border:0;border-radius:0;min-height:62px;padding:6px 2px;font-size:14px;color:var(--soft);display:grid;justify-items:center;line-height:1.4}nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav [aria-current]{color:var(--ink);box-shadow:inset 0 4px var(--red)}
 </style>
 <main id="v-home">
-<header class="hero"><div class="wrap"><h1>هضر معايا</h1><p>اتعلم المغربي من ودنك. كل جملة بصوت مغربي حقيقي.</p><button id="cont"></button> <button id="inst" hidden>نزّله على الموبايل</button><p id="insttxt" hidden style="padding-top:8px"></p></div>
+<header class="hero"><div class="wrap"><h1>هضر معايا</h1><p>اتعلم المغربي من ودنك. كل جملة بصوت مغربي حقيقي.</p><button id="cont"></button> <button id="place" class="ghost">عندي شوية مغربي: حدد مستواي</button> <button id="inst" class="ghost" hidden>نزّله على الموبايل</button><p id="insttxt" hidden style="padding-top:8px"></p></div>
 <svg class="scene" viewBox="0 0 800 220" role="img" aria-label="تاكسي أحمر صغير ماشي قدام بيوت كازا البيضا">
 <defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9202f"/><stop offset="1" stop-color="#ff8a5c"/></linearGradient></defs>
 <path fill="url(#sk)" d="M0 0h800v190H0z"/><circle cx="590" cy="92" r="42" fill="#ffd9a0"/>
@@ -44,11 +44,11 @@ nav button{flex:0 1 170px;border:0;border-radius:0;min-height:62px;padding:6px 2
 <g fill="#0a6b4a"><path d="M42 128h18v22H42zM76 128h18v22H76zM166 104h16v24h-16zM196 104h16v24h-16zM226 104h16v24h-16zM166 142h16v24h-16zM226 142h16v24h-16zM388 120h16v20h-16zM418 120h16v20h-16zM558 126h18v22h-18zM592 126h18v22h-18zM622 126h12v22h-12z"/><path d="M194 190v-34a11 11 0 0 1 22 0v34zM400 190v-26a10 10 0 0 1 20 0v26z"/></g>
 <path fill="#3a1216" d="M0 186h800v34H0z"/><path stroke="#fff" stroke-width="4" stroke-dasharray="40 30" d="M0 206h800"/>
 <g class="car"><ellipse cx="330" cy="202" rx="112" ry="7" fill="#1e0709"/><path fill="#e22b3a" d="M226 194v-26c0-10 6-16 18-18l22-4 24-30c4-5 9-7 16-7h66c8 0 13 3 17 9l20 32 20 6c8 3 11 8 11 16v22z"/><path fill="#a91322" d="M226 178h214v16H226z"/><path fill="#ffe9d6" d="M282 146l20-25c2-3 5-4 9-4h21v29zM342 117h26c5 0 8 2 11 6l14 23h-51z"/><path fill="#fff" d="M318 92h44v17h-44z"/><path fill="#c9202f" d="M324 98h32v5h-32z"/><path stroke="#8c0d1b" stroke-width="2" d="M337 117v70"/><path fill="#ffe08a" d="M226 166h12v12h-12z"/><g fill="#1e0709"><circle cx="272" cy="192" r="19"/><circle cx="398" cy="192" r="19"/></g><g fill="#ddd"><circle cx="272" cy="192" r="8"/><circle cx="398" cy="192" r="8"/></g></g></svg></header>
-<div class="wrap"><div class="nums" id="nums"></div><ol class="road" id="road"></ol>
+<div class="wrap"><div class="nums" id="nums"></div><div class="sw"><button id="hard" role="switch" aria-checked="false" aria-labelledby="hardl" aria-describedby="hardt"><i></i></button><div><b id="hardl">الوضع الصعب</b><p id="hardt"></p></div></div><ol class="road" id="road"></ol>
 <p style="color:var(--soft);font-size:14px;padding:16px 0">الأصوات من مشروع DODa المفتوح: مغاربة سجلوا جمل بصوتهم (AtlasIA، رخصة MIT، ونسخة Jip7e برخصة CC BY 4.0). اتقصت واتظبط صوتها هنا. ترجمة الجمل للمصري مش جزء من المشروع.</p></div></main>
 
 <style>.pg{padding-top:24px}.pg h2{font-size:36px}.pg>.wrap>p{color:var(--soft);margin-bottom:16px}</style>
-<main id="v-review" class="pg" hidden><div class="wrap"><h2>المراجعة</h2><p id="revtxt"></p><button class="main" id="revgo">ابدأ المراجعة</button></div></main>
+<main id="v-review" class="pg" hidden><div class="wrap"><h2>المراجعة</h2><p id="revtxt"></p><button class="main" id="revgo">ابدأ المراجعة</button><h2 style="margin-top:36px">مواقف</h2><p style="color:var(--soft);margin-bottom:14px">حد بيكلمك بالمغربي. اسمعه واختار الرد الصح.</p><div class="sc" id="scn"></div></div></main>
 
 <style>
 .log{display:flex;flex-direction:column;gap:10px;margin:16px 0}.log div{max-width:88%;padding:10px 16px;border-radius:18px;background:var(--tint)}.log .me{align-self:flex-end;background:var(--red);color:#fff}.log .fix{align-self:flex-end;background:var(--greenbg);font-size:15px}.log small{display:block;color:var(--soft);font-size:14px}
@@ -63,75 +63,124 @@ nav button{flex:0 1 170px;border:0;border-radius:0;min-height:62px;padding:6px 2
 
 <style>
 #les{position:fixed;inset:0;background:var(--bg);z-index:10;display:flex;flex-direction:column}.top{display:flex;gap:14px;align-items:center;padding:12px 16px;max-width:760px;width:100%;margin:auto}.bar{flex:1;height:14px;border-radius:9px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--red);transition:width .3s}
-#stage{flex:1;overflow-y:auto;width:100%}.st{max-width:620px;margin:auto;padding:12px 16px 24px;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:16px;text-align:center}.st .big{font-size:clamp(38px,10vw,60px)}.st .eg{font-size:21px}.st .ask{color:var(--soft)}
+#stage{flex:1;overflow-y:auto;width:100%}.st{max-width:620px;margin:auto;padding:12px 16px 24px;min-height:100%;display:flex;flex-direction:column;justify-content:center;gap:16px;text-align:center}.st .big{font-size:clamp(38px,10vw,60px)}.st .long{font-size:clamp(27px,7.4vw,40px)}.tip{background:var(--tint);border-radius:12px;padding:10px 14px;font-size:16px}#typ{min-height:56px;border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:8px 16px;font-size:20px;width:100%}.opts .ma{font-size:22px!important}.st :focus:not(:focus-visible){outline:0}@media(max-height:700px){.snd .play{width:60px;height:60px}.st{gap:10px}.opts{gap:7px}.opts button{min-height:50px;font-size:17px}}.st .eg{font-size:21px}.st .ask{color:var(--soft)}
 .snd{display:flex;gap:12px;justify-content:center;align-items:center}.snd .play{width:84px;height:84px;background:var(--red);border-color:var(--red);color:#fff}.snd .play svg{width:34px}
 .opts{display:grid;gap:10px}.opts button{text-align:start;font-size:18px;min-height:58px}.opts .sel,.opts .ok{border-color:var(--green);background:var(--greenbg)}.opts .no{border-color:var(--red);background:var(--tint)}
 .slot,.bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:58px}.slot{border-bottom:3px solid var(--line);padding-bottom:8px}.slot button,.bank button{font-size:19px}
-.foot{border-top:2px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px))}.foot>div{max-width:620px;margin:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.foot p{flex:1 1 200px}.foot button{flex:1 1 140px}.foot.good{background:var(--greenbg)}.foot.bad{background:var(--tint)}
+.foot{border-top:2px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px))}.foot>div{max-width:620px;margin:auto;display:flex;flex-wrap:wrap;gap:10px;align-items:center}.foot small{display:block;font-size:15px;margin-top:4px}.mini{min-height:36px!important;padding:2px 12px!important;flex:none!important;font-size:14px}.foot p{flex:1 1 200px}.foot button{flex:1 1 140px}.foot.good{background:var(--greenbg)}.foot.bad{background:var(--tint)}
 </style>
 <section id="les" role="dialog" aria-modal="true" aria-label="الدرس" hidden><div class="top"><button id="x">خروج</button><div class="bar"><i id="pb"></i></div></div><div id="stage"></div><div class="foot" id="foot"><div><p id="fb" aria-live="polite"></p><button class="main" id="go">كمّل</button></div></div></section>
 
 <script>
 {
 const $=i=>document.getElementById(i),ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const PI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',GAP=[0,1,2,4,8,16,30],KEY='hdr-ma';
+const PI='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>',GAP=[0,1,2,4,8,16,30],KEY='hdr-ma',PASS=80;
 const today=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a};
-const norm=s=>s.replace(/[\u064B-\u0652؟،]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();
-let P={units:[]},ALL=[],S={c:{},u:{},d:[]},ref=null,saveT=0,L=null,view='home';
-// تقدّم: c[id]=[خانة, يوم المراجعة, وقت آخر إجابة] ، u[محطة]=أحسن نتيجة ، d=أيام المذاكرة
+const norm=s=>s.replace(/\([^)]*\)/g,'').replace(/[\u064B-\u0652ـ؟،.!]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ڭ|گ/g,'ك').replace(/\s+/g,' ').trim();
+// كلمات بنفس المعنى أو بإملا مختلف: ما ينفعش تتحط فخ قدام بعض
+const EQ=['انت نتا نت انتي','هدا هادا هذا هاد','هادي هدي هذي','شنو اش اشنو شناهي شناهو','امتي امتا فوقاش','كي كيفاش كيف','انا انايا','في ف','علي ع','ال د ديال','ليا لي','مزيان مزيانه زوين زوينه واعر واعره بنين ناضي','دغيا بالزربه','غادي غا','بغيت باغي محتاج','خاصني خصني محتاج','باباك الواليد','السيمانه','دابا دبا','حيت','الي ايلا الا','كنظن كنضن','مكنظنش مكنضنش','كتر اكثر','راه را','كاين كاينه','ملي فاش','واخا صافي','يلاه يالاه','عيط نعيط','سالي نسالي','عيان مريض'].map(g=>g.split(' ').map(norm));
+const root=w=>{w=norm(w);const g=EQ.findIndex(x=>x.includes(w));return g>=0?'#'+g:w.replace(/^غان/,'غن').replace(/^غات/,'غت').replace(/^ما(?=.{3,}ش$)/,'م').replace(/^تن(?=.{3})/,'كن').replace(/ض/g,'ظ')};
+const same=(a,b)=>root(a)===root(b);
+// جمل معناها قريب جدًا: ما يظهروش مع بعض
+const SYN=['فكرة زوينة|هادي فكرة مزيانة|فكرة واعرة','اه كنظن عندك الصح|انت عندك الصح','واش الدنيا هانية؟|الدنيا هانية','دابا نعيط ليك|غنعيط ليك من بعد','واخا|صافي|ماشي مشكل|صافي باراكا','غالي بزاف|الخضرة غالية','سير نيشان|سير شوية القدام','مفهمتش|معرفتش|ما عرفت والو','عيط ليا|دابا نعيط ليك','اجي دغيا|هاني جاي دغيا','نشوفك غدا|نتلاقاو غدا','شنو لي وقع؟|أش كدير؟|شنو قلتي؟','توحشت صحابي|توحشت فاميلتي|توحّشت جدّي','غادي نرجع|غادي نرجع بالزربة','بسلامة|تهلا','خاصني نمشي دابا|خاصنا نتحركو بالزربة','كيدايرة؟|واش انت لاباس؟|واش الدنيا هانية؟','انا مريض|كنحس براسي عيان','هنا زوين بزاف|هادشي زوين نيت','مريقل|ناضي|واعر','ها هي الوالدة|الواليد محامي'].map(g=>g.split('|').map(norm));
+const clash=(a,b)=>{const x=norm(a[1]),y=norm(b[1]);return x===y||norm(a[2])===norm(b[2])||SYN.some(g=>g.includes(x)&&g.includes(y))};
+// سر صغير يظهر لما تغلط
+const TIPS=[[/(^| )ما? ?\S+ش( |$)|(^| )م\S+ش( |$)/,'«ما…ش» زي المصري، وساعات الألف بتتاكل: مفهمتش = ما فهمتش.'],[/(^| )(غادي|غ\S{3,}|غان\S+|غات\S+)/,'«غادي» أو «غـ» قبل الفعل = الـ«هـ» بتاعة المستقبل.'],[/(^| )(الى|ايلا|الا) /,'«الى» و«ايلا» و«الا» = لو. هي هي، بتتكتب بأشكال.'],[/(^| )ك[نتي]\S+/,'الكاف قبل الفعل = الباء في المصري: كنمشي = بامشي.'],[/(^| )(ديال\S*|د) /,'«ديال» أو «د» = بتاع.'],[/(^| )ملي |(^| )فاش /,'«ملي» و«فاش» = لما.'],[/(^| )باش /,'«باش» = عشان، وفي السؤال ممكن تبقى «بإيه».'],[/^واش /,'«واش» في أول الجملة معناها إنها سؤال بآه أو لأ.'],[/(^| )(تا|حتى) /,'«تا» = ولا، أو حتى.'],[/(^| )(خاص|خص)\S*/,'«خاصني» = لازم أنا، «خاصك» = لازم إنت.'],[/(^| )\S+(يو|او)( |$)/,'الواو في الآخر علامة الجمع: نمشيو = نمشي إحنا.'],[/(^| )(شي|واحد) /,'«شي» و«واحد» قبل الاسم = أي، أو واحد من.']];
+const tip=c=>TIPS.find(t=>t[0].test(c[1].replace(/[؟،]/g,'')))?.[1]||'';
+let P={units:[]},ALL=[],S={c:{},u:{},d:[]},hard=false,ref=null,saveT=0,L=null,view='home',last=null;
+// التقدّم: c[id]=[خانة, يوم المراجعة, وقت] ، u[محطة]=أحسن نتيجة ، d=أيام المذاكرة
 const merge=o=>{if(!o)return;for(const k in o.c||{})if(!S.c[k]||o.c[k][2]>S.c[k][2])S.c[k]=[...o.c[k]];for(const k in o.u||{})S.u[k]=Math.max(S.u[k]||0,o.u[k]);S.d=[...new Set([...S.d,...(o.d||[])])].sort((a,b)=>a-b).slice(-400)};
-const local=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch{return null}};
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},wr=(k,v)=>{try{v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let busy=false,again=false;
 const push=async()=>{if(!ref)return;if(busy){again=true;return}busy=true;try{await ref.set(JSON.parse(JSON.stringify(S)))}catch{}busy=false;if(again){again=false;push()}};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}clearTimeout(saveT);saveT=setTimeout(push,1500)};
+const save=()=>{merge(rd(KEY));wr(KEY,S);clearTimeout(saveT);saveT=setTimeout(push,1500)};
+addEventListener('storage',e=>{if(e.key===KEY){merge(rd(KEY));if(!L)home()}});
 const cloud=async()=>{try{const db=await window.claude?.use?.('db'),user=await window.claude?.use?.('user');if(!db||!user)return;const id=await user.id();if(!id)return;const r=db.doc('data/users/'+id+'/'+KEY),s=await r.get();if(s.exists)merge(s.data());else if(s.metadata?.fromCache)return;ref=r;save();if(!L)home()}catch{}};
-const au=new Audio(),url={};let pack=null,packing=null;
+const au=new Audio(),url={};let pack=null,packing=null,want=0;
 const getPack=()=>packing??=fetch(P.audio).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>pack=b).catch(e=>{packing=null;throw e});
-const soundFail=()=>{if(L)$('fb').textContent='الصوت ما اشتغلش. اتأكد من النت ودوس تاني.'};let want=0;
-const play=async(id,rate=1)=>{const w=++want;try{if(!pack)await getPack()}catch{return soundFail()}if(w!==want)return;const c=ALL.find(x=>x[0]===id);url[id]??=URL.createObjectURL(new Blob([pack.slice(c[4],c[4]+c[5])],{type:'audio/mpeg'}));au.src=url[id];au.preservesPitch=au.webkitPreservesPitch=true;au.defaultPlaybackRate=au.playbackRate=rate;au.play().catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError')soundFail()})};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)play(+b.dataset.p,+b.dataset.r||1)});
-const grade=(c,ok)=>{const o=S.c[c[0]],b=ok?Math.min(6,(o?o[0]:0)+(!o||o[1]<=today()?1:0)):0;S.c[c[0]]=[b,ok?(o&&o[1]>today()?o[1]:today()+GAP[b]):today(),Date.now()];if(!S.d.includes(today()))S.d.push(today());save()};
-const due=()=>ALL.filter(c=>S.c[c[0]]&&S.c[c[0]][1]<=today());
+const say=t=>{if(L&&!L.done)$('fb').textContent=t};
+const play=async(id,rate=1)=>{const w=++want;try{if(!pack)await getPack()}catch{return say('الصوت ما اشتغلش. اتأكد من النت ودوس تاني.')}if(w!==want)return;const c=ALL.find(x=>x[0]===id);url[id]??=URL.createObjectURL(new Blob([pack.slice(c[4],c[4]+c[5])],{type:'audio/mpeg'}));au.src=url[id];au.preservesPitch=au.webkitPreservesPitch=true;au.defaultPlaybackRate=au.playbackRate=rate;au.play().catch(e=>{if(e.name==='NotAllowedError')say('دوس على زرار الصوت عشان تسمع.');else if(e.name!=='AbortError')say('الصوت ما اشتغلش. دوس تاني.')})};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b||b.disabled)return;play(+b.dataset.p,+b.dataset.r||1);if(b.dataset.left){const n=b.dataset.left-1;b.dataset.left=n;const m=$('left');if(m)m.textContent=n?`فاضل ${ar(n)}`:'خلصت المرات';if(!n){b.disabled=true;delete b.dataset.left}}});
+const words=c=>c[1].replace(/[؟،]/g,'').split(/\s+/),easy=c=>norm(c[1])===norm(c[2]);
+const grade=(c,ok)=>{const o=S.c[c[0]],t=today();let b=ok?Math.min(6,(o?o[0]:0)+(!o||o[1]<=t?1:0)):0;if(ok&&L?.test)b=Math.max(b,4);S.c[c[0]]=[b,!ok?t:o&&o[1]>t&&!L?.test?o[1]:t+GAP[b],Date.now()];if(!S.d.includes(t))S.d.push(t);save()};
+const due=()=>ALL.filter(c=>S.c[c[0]]&&S.c[c[0]][1]<=today()).sort((a,b)=>(S.c[a[0]][0]>0)-(S.c[b[0]][0]>0)||S.c[a[0]][1]-S.c[b[0]][1]);
 const streak=()=>{let t=today(),n=0;if(!S.d.includes(t))t--;while(S.d.includes(t)){n++;t--}return n};
-const home=()=>{if(!ALL.length)return;const next=P.units.findIndex((u,i)=>S.u[i]===undefined),n=next<0?0:next;
-$('cont').textContent=next<0?'الرحلة خلصت. عيدها من الأول':Object.keys(S.c).length?'كمّل: '+P.units[n].t:'ابدأ أول محطة';$('cont').onclick=()=>lesson(n);
-$('nums').innerHTML=`<span><b>${ar(Object.values(S.c).filter(x=>x[0]>0).length)}</b>جملة عرفتها من ${ar(ALL.length)}</span><span><b>${ar(streak())}</b>يوم مذاكرة ورا بعض</span>`;
-$('road').innerHTML=P.units.map((u,i)=>`<li class="${S.u[i]!==undefined?'done':i===n?'on':''}"><button data-u="${i}"><span class="ma">${u.t}</span><span class="n">${S.u[i]!==undefined?ar(S.u[i])+'٪':ar(u.c.length)+' جملة'}</span><small>${u.s}</small></button></li>`).join('');
-const d=due().length;$('revtxt').textContent=d?`عندك ${ar(d)} جملة جه وقتها النهارده.`:Object.keys(S.c).length?'ما فيش حاجة مستنياك النهارده. ممكن تراجع جمل عشوائية من اللي عرفتها.':'خلّص أول محطة، والجمل هترجعلك هنا في الوقت اللي بتبدأ تنساها فيه.';$('revgo').hidden=!Object.keys(S.c).length};
-$('road').onclick=e=>{const b=e.target.closest('[data-u]');if(b)lesson(+b.dataset.u)};
-$('revgo').onclick=()=>{let q=mix(due());if(!q.length)q=mix(ALL.filter(c=>S.c[c[0]]));run(q.slice(0,15).map(c=>({k:kind(c),c})),null)};
-const words=c=>c[1].replace(/[؟،]/g,'').split(' ');
+const sc=i=>S.u[P.units[i].id],done=i=>sc(i)>=PASS;
+const home=()=>{if(!ALL.length)return;const next=P.units.findIndex((u,i)=>!done(i)),n=next<0?0:next,tot=ALL.filter(c=>!easy(c)).length,k=Object.values(S.c).filter(x=>x[0]>0).length,half=rd('hdr-les');
+$('cont').textContent=next<0?'خلصت الرحلة. عيدها':(half&&P.units[n].id===half.u||k?'كمّل: ':'ابدأ: ')+P.units[n].t;$('cont').onclick=()=>lesson(n);$('place').hidden=k>40;
+$('nums').hidden=!k;$('nums').innerHTML=`<span><b>${ar(k)}</b> جملة عرفتها من ${ar(tot)}</span><span><b>${ar(streak())}</b> يوم مذاكرة ورا بعض</span>`;
+$('road').innerHTML=P.units.map((u,i)=>`<li class="${done(i)?'done':i===n?'on':''}"><button data-u="${i}"><span class="ma">${u.t}</span><span class="n">${sc(i)!==undefined?(done(i)?'':'عيدها: ')+ar(sc(i))+'٪':ar(u.c.length)+' جملة'}</span><small>${u.s}</small></button>${done(i)?'':`<button class="tst" data-t="${i}" aria-label="اختبرني في ${u.t}">اختبرني</button>`}</li>`).join('');
+const d=due().length;$('revtxt').textContent=d?`عندك ${ar(d)} جملة جه وقتها. اللي غلطت فيها بتيجي الأول.`:k?'ما فيش حاجة مستنياك النهارده. ممكن تراجع جمل عشوائية من اللي عرفتها.':'خلّص أول محطة، والجمل هترجعلك هنا قبل ما تنساها.';$('revgo').hidden=!k&&!d};
+$('road').onclick=e=>{const t=e.target.closest('[data-t]'),b=e.target.closest('[data-u]');if(t)test(+t.dataset.t);else if(b)lesson(+b.dataset.u)};
+$('revgo').onclick=()=>{let q=due().slice(0,15);if(!q.length)q=mix(ALL.filter(c=>S.c[c[0]])).slice(0,15);run(mix(q).map(c=>({k:kind(c),c})),{})};
+const pickK=(c,j)=>words(c).length>1&&j%2?'rev':'fast';
 const kind=c=>{const k=['fast','pick'];if(words(c).length>=3)k.push('build','rev','rev');else if(words(c).length===2)k.push('rev');return k[Math.floor(Math.random()*k.length)]};
-const lesson=i=>{const cs=P.units[i].c,q=[];for(let g=0;g<cs.length;g+=4){const s=cs.slice(g,g+4);q.push(...s.map(c=>({k:'new',c})),...mix(s).map(c=>({k:'mean',c})),...mix(s).map(c=>({k:words(c).length>=3?'build':'pick',c})))}
-const old=mix(P.units.slice(0,i).flatMap(u=>u.c).filter(c=>S.c[c[0]])).slice(0,4);q.push({k:'gate'},...mix([...mix(cs).slice(0,8),...old]).map((c,j)=>({k:j%2&&words(c).length>1?'rev':'fast',c})));run(q,i)};
-const run=(q,u)=>{L={q,u,i:0,n:q.length,ok:0,all:0};$('les').hidden=false;$('x').focus();step()};
-const close=()=>{want++;au.pause();L=null;$('les').hidden=true;home();show(view)};$('x').onclick=close;
-const others=(c,n)=>{const un=P.units.find(u=>u.c.includes(c)).c,seen=new Set([norm(c[2])]),o=[];const w=new Set([...words(c),...c[2].replace(/[؟،]/g,'').split(' ')]),near=x=>[...words(x),...x[2].replace(/[؟،]/g,'').split(' ')].filter(y=>w.has(y)).length,pool=mix(ALL).filter(x=>x!==c).sort((a,b)=>near(b)-near(a)).slice(0,n+2);for(const x of[...mix(pool),...mix(un)]){const e=norm(x[2]);if(!seen.has(e)&&norm(x[1])!==norm(c[1])){seen.add(e);o.push(x)}if(o.length===n)break}return o};
-const snd=c=>`<div class="snd"><button class="play" data-p="${c[0]}" aria-label="اسمع">${PI}</button><button data-p="${c[0]}" data-r=".7">بالراحة</button></div>`;
+const lesson=i=>{const u=P.units[i],h=rd('hdr-les');if(h&&h.u===u.id&&h.i<h.q.length){const q=h.q.map(x=>({...x,c:x.id&&ALL.find(c=>c[0]===x.id)}));if(q.every(x=>x.k==='gate'||x.c)){return run(q,{u:i,i:h.i,ok:h.ok,all:h.all,test:h.test,miss:h.miss.map(id=>ALL.find(c=>c[0]===id)).filter(Boolean)})}}
+const cs=u.c,q=[];for(let g=0;g<cs.length;g+=4){const s=cs.slice(g,g+4),z=s.filter(c=>!easy(c));q.push(...s.filter(c=>!(hard&&S.c[c[0]]?.[0]>1)).map(c=>({k:'new',c})),...mix(z).map(c=>({k:hard?'fast':'mean',c})),...mix(z).map(c=>({k:words(c).length>=3?'build':'pick',c})))}
+const old=mix(P.units.slice(0,i).flatMap(x=>x.c).filter(c=>S.c[c[0]]&&!easy(c))).slice(0,4);q.push({k:'gate'},...mix([...mix(cs.filter(c=>!easy(c))).slice(0,8),...old]).map((c,j)=>({k:pickK(c,j),c})));run(q,{u:i})};
+const test=i=>{wr('hdr-les',null);run([{k:'gate'},...mix(P.units[i].c.filter(c=>!easy(c))).map((c,j)=>({k:pickK(c,j),c}))],{u:i,test:true})};
+// تحديد المستوى: جملتين من كل محطة مختارة، ويقف بعد ٣ غلطات ورا بعض
+$('place').onclick=()=>run([0,3,6,9,12,15,18,21,24,26].flatMap(i=>mix(P.units[i].c.filter(c=>!easy(c)&&words(c).length>1)).slice(0,2).map((c,j)=>({k:j?'rev':'fast',c,st:i}))),{place:true,row:0,bad:null});
+const run=(q,o)=>{const was=!!L;L={q,i:0,ok:0,all:0,miss:[],...o};$('les').hidden=false;for(const x of[...document.querySelectorAll('main'),$('nav')])x.inert=true;if(!was)try{history.pushState({les:1},'')}catch{}step()};
+const keep=()=>{if(L&&L.u!==undefined&&!L.end)wr('hdr-les',{u:P.units[L.u].id,i:L.i,ok:L.ok,all:L.all,test:L.test,miss:L.miss.map(c=>c[0]),q:L.q.map(({k,c,n})=>({k,id:c?.[0],n}))})};
+const shut=()=>{if(!L)return;want++;au.pause();keep();const u=L.u;L=null;$('les').hidden=true;for(const x of[...document.querySelectorAll('main'),$('nav')])x.inert=false;home();show(view);(document.querySelector(`[data-u="${u}"]`)||$('cont')).focus?.({preventScroll:true})};
+const close=()=>{let b=false;try{b=history.state?.les}catch{}shut();if(b)try{history.back()}catch{}};
+$('x').onclick=close;addEventListener('popstate',shut);
+const others=(c,n)=>{const q=/؟/.test(c[2]),len=c[2].split(' ').length,w=new Set([...words(c),...c[2].split(' ')].map(norm)),near=x=>[...words(x),...x[2].split(' ')].filter(y=>w.has(norm(y))).length*2+(/؟/.test(x[2])===q?3:0)-Math.abs(x[2].split(' ').length-len);const o=[];for(const x of mix(ALL).sort((a,b)=>near(b)-near(a))){if(x===c||easy(x)||clash(x,c)||o.some(y=>clash(x,y)))continue;o.push(x);if(o.length>=n+3)break}return mix(o).slice(0,n)};
+const snd=(c,r=1,slow=true)=>hard?`<div class="snd"><button class="play" data-p="${c[0]}" data-r="${r}" data-left="2" aria-label="اسمع">${PI}</button><span id="left">فاضل ${ar(2)}</span></div>`:`<div class="snd"><button class="play" data-p="${c[0]}" data-r="${r}" aria-label="اسمع">${PI}</button>${slow?`<button data-p="${c[0]}" data-r=".75">بالراحة</button>`:''}</div>`;
 const foot=(cls,t,b,on)=>{$('foot').className='foot '+cls;$('fb').textContent=t;$('go').textContent=b;$('go').disabled=!on};
-const result=(c,ok,q)=>{L.all++;if(ok)L.ok++;else if(!q.re)L.q.push({...q,re:1});grade(c,ok);L.done=true;foot(ok?'good':'bad',ok?`مزيان! ${c[1]} = ${c[2]}`:`الصح: ${c[1]} = ${c[2]}`,'كمّل',true);$('go').focus()};
-const step=()=>{L.done=false;$('pb').style.width=100*L.i/L.q.length+'%';const q=L.q[L.i],st=$('stage');if(!q)return end();const c=q.c;st.scrollTop=0;
-if(q.k==='gate'){st.innerHTML='<div class="st"><div class="ma big">التحدي</div><p class="eg">صوت أسرع من غير «بالراحة»، وجمل تقولها إنت من دماغك.</p></div>';L.done=true;foot('','','يلاه',true);return}
-if(q.k==='new'){st.innerHTML=`<div class="st"><div class="ma big">${c[1]}</div>${snd(c)}<p class="eg">${c[2]}</p><p class="ask">${c[3]==='F'?'صوت ست':'صوت راجل'}. اسمع، وقولها بصوت عالي وراه.</p>${L.u!==null?'<button id="skip">عارف المحطة دي، اختبرني على طول</button>':''}</div>`;if(L.u!==null)$('skip').onclick=()=>{const cs=mix(P.units[L.u].c);run([{k:'gate'},...cs.map((c,j)=>({k:j%2&&words(c).length>1?'rev':'fast',c}))],L.u)};L.done=true;foot('','','قلتها',true);play(c[0]);return}
-if(q.k==='mean'||q.k==='fast'){const f=q.k==='fast';st.innerHTML=`<div class="st"><p class="ask">${f?"سمعت إيه؟ بسرعة أهل البلد":"سمعت إيه؟"}</p>${f?`<div class="snd"><button class="play" data-p="${c[0]}" data-r="1.2" aria-label="اسمع">${PI}</button></div>`:snd(c)}<div class="opts">${mix([c,...others(c,f?4:3)]).map(x=>`<button data-o="${x[0]}">${x[2]}</button>`).join('')}</div></div>`;foot('','','كمّل',false);play(c[0],f?1.2:1);
-st.querySelector('.opts').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||L.done)return;const ok=+b.dataset.o===c[0];if(!ok)b.className='no';st.querySelector(`[data-o="${c[0]}"]`).className='ok';result(c,ok,q)};return}
-if(q.k==='pick'){let sel=null;st.innerHTML=`<div class="st"><p class="ask">مين فيهم بيقول:</p><p class="ma big">${c[2]}</p><div class="opts">${mix([c,...others(c,3)]).map((x,i)=>`<button data-o="${x[0]}" data-p="${x[0]}">صوت ${ar(i+1)}</button>`).join('')}</div></div>`;foot('','اسمعهم واختار واحد.','أكّد',false);
-st.querySelector('.opts').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||L.done)return;sel=+b.dataset.o;for(const x of st.querySelectorAll('[data-o]'))x.className=x===b?'sel':'';$('go').disabled=false};
+let lock=0;
+const result=(c,ok,q,mine)=>{const first=!q.n;if(first){L.all++;if(ok)L.ok++;else L.miss.push(c)}
+if(L.place){if(ok)L.row=0;else{L.row++;L.bad??=q.st}}else{if(first||!ok)grade(c,ok);if(!ok&&!L.test&&(q.n||0)<3)L.q.splice(Math.min(L.q.length,L.i+5),0,{...q,n:(q.n||0)+1})}
+L.done=true;lock=Date.now()+450;foot(ok?'good':'bad','','كمّل',true);const f=$('fb');f.innerHTML=`<b>${ok?'مزيان!':'الصح'}</b> ${esc(c[1])} = ${esc(c[2])}${mine?`<small>${mine}</small>`:''}${!ok&&tip(c)?`<small>${tip(c)}</small>`:''}`;$('go').focus()};
+const rate=c=>{const b=S.c[c[0]]?.[0]||0;return hard?(b>=3?1.35:1.25):1.2};
+const step=()=>{want++;au.pause();L.done=false;L.check=null;$('pb').style.width=100*L.i/L.q.length+'%';if(L.place&&L.row>=3)L.i=L.q.length;const q=L.q[L.i],st=$('stage');if(!q)return end();if(L.i)keep();const c=q.c;st.scrollTop=0;
+const set=h=>{st.innerHTML=`<div class="st">${h}</div>`;const a=st.querySelector('.ask,.big');a.tabIndex=-1;a.focus({preventScroll:true})};
+if(q.k==='gate'){set(`<div class="ma big">التحدي</div><p class="eg">صوت أسرع من غير «بالراحة»، وجمل تقولها إنت من دماغك.</p>${L.test?`<p class="ask">محتاج ${ar(PASS)}٪ عشان تعدّي المحطة.</p>`:''}`);L.done=true;foot('','','يلاه',true);return}
+if(q.k==='new'){set(`<div class="ma big${c[1].length>24?' long':''}">${c[1]}</div><div class="snd"><button class="play" data-p="${c[0]}" aria-label="اسمع">${PI}</button><button data-p="${c[0]}" data-r=".75">بالراحة</button></div><p class="eg">${c[2]}</p>${tip(c)?`<p class="tip">${tip(c)}</p>`:''}<p class="ask">${c[3]==='F'?'صوت ست':'صوت راجل'}. اسمع، وقولها بصوت عالي وراه.</p>`);L.done=true;foot('','','قلتها',true);play(c[0]);return}
+if(q.k==='mean'||q.k==='fast'){const f=q.k==='fast',r=f?rate(c):1;set(`<p class="ask">${f?'سمعت إيه؟ بسرعة أهل البلد':'سمعت إيه؟'}</p>${snd(c,r,!f)}<div class="opts">${mix([c,...others(c,f?4:3)]).map(x=>`<button data-o="${x[0]}">${x[2]}</button>`).join('')}</div>`);foot('','','كمّل',false);play(c[0],r);
+st.querySelector('.opts').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||L.done)return;const id=+b.dataset.o,ok=id===c[0],x=ALL.find(y=>y[0]===id);if(!ok)b.className='no';st.querySelector(`[data-o="${c[0]}"]`).className='ok';result(c,ok,q,ok?'':`اللي اخترته كان: ${esc(x[1])} <button class="mini" data-p="${id}">اسمعه</button>`)};return}
+if(q.k==='say'){set(`<p class="ask">${q.w}. رد عليه:</p>${snd(c)}<div class="opts">${mix(q.o).map(x=>`<button class="ma" data-o="${x[0]}">${x[1]}</button>`).join('')}</div>`);foot('','','كمّل',false);play(c[0]);
+st.querySelector('.opts').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||L.done)return;const id=+b.dataset.o,ok=id===q.a[0];if(!ok)b.className='ma no';st.querySelector(`[data-o="${q.a[0]}"]`).className='ma ok';play(q.a[0]);result(q.a,ok,q,`هو قال: ${esc(c[1])} = ${esc(c[2])}`)};return}
+if(q.k==='pick'){let sel=null;set(`<p class="ask">مين فيهم بيقول:</p><p class="ma big${c[2].length>24?' long':''}">${c[2]}</p><div class="opts">${mix([c,...others(c,3)]).map((x,i)=>`<button data-o="${x[0]}" data-p="${x[0]}">صوت ${ar(i+1)}</button>`).join('')}</div>`);foot('','اسمعهم واختار واحد.','أكّد',false);
+st.querySelector('.opts').onclick=e=>{const b=e.target.closest('[data-o]');if(!b||L.done)return;sel=+b.dataset.o;for(const x of st.querySelectorAll('[data-o]')){x.className=x===b?'sel':'';x.setAttribute('aria-pressed',x===b)}$('go').disabled=false};
 L.check=()=>{for(const x of st.querySelectorAll('[data-o]')){const id=+x.dataset.o;x.className=id===c[0]?'ok':id===sel?'no':'';x.textContent=ALL.find(y=>y[0]===id)[1]}play(c[0]);result(c,sel===c[0],q)};return}
-const rv=q.k==='rev',w=words(c),extra=mix([...new Set(others(c,6).flatMap(words).filter(x=>!w.includes(x)))]).slice(0,rv?5:4),bank=mix([...w,...extra]),put=[];
-st.innerHTML=`<div class="st">${rv?`<p class="ask">قولها بالمغربي</p><p class="ma big">${c[2]}</p>`:`<p class="ask">ركّب الجملة اللي سمعتها</p>${snd(c)}`}<div class="slot" id="slot"></div><div class="bank" id="bank"></div></div>`;foot('','','أكّد',false);if(!rv)play(c[0]);
+const rv=q.k==='rev',w=words(c),head=rv?`<p class="ask">قولها بالمغربي</p><p class="ma big${c[2].length>24?' long':''}">${c[2]}</p>`:`<p class="ask">${hard?'اكتب':'ركّب'} الجملة اللي سمعتها</p>${snd(c)}`;
+if(hard){set(`${head}<input id="typ" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" aria-label="اكتبها بالمغربي" placeholder="اكتبها بالمغربي">`);foot('','الإملا مش مهمة، المهم الكلام.','أكّد',false);if(!rv)play(c[0]);const t=$('typ');t.oninput=()=>$('go').disabled=!t.value.trim();t.onkeydown=e=>{if(e.key==='Enter'&&t.value.trim()&&!L.done){e.preventDefault();L.check?.()}};
+L.check=()=>{const v=t.value,s=close2(v,c[1]);t.readOnly=true;if(rv)play(c[0]);result(c,s>=.8,q,s>=.98?'':s>=.8?`قريبة كفاية. كتبت: ${esc(v)}`:`كتبت: ${esc(v)}`)};return}
+const ex=[];for(const x of mix([...new Set(others(c,8).flatMap(words))])){if(w.some(y=>same(x,y))||ex.some(y=>same(x,y)))continue;ex.push(x);if(ex.length===(rv?5:4))break}
+const bank=mix([...w,...ex]),put=[];set(`${head}<div class="slot" id="slot"></div><div class="bank" id="bank"></div>`);foot('','','أكّد',false);if(!rv)play(c[0]);
 const draw=()=>{$('slot').innerHTML=put.map((j,k)=>`<button data-k="${k}">${bank[j]}</button>`).join('');$('bank').innerHTML=bank.map((t,j)=>put.includes(j)?'':`<button data-j="${j}">${t}</button>`).join('');$('go').disabled=!put.length};draw();
 $('bank').onclick=e=>{const b=e.target.closest('[data-j]');if(b&&!L.done){put.push(+b.dataset.j);draw()}};$('slot').onclick=e=>{const b=e.target.closest('[data-k]');if(b&&!L.done){put.splice(+b.dataset.k,1);draw()}};
-L.check=()=>{if(rv)play(c[0]);result(c,put.map(j=>bank[j]).join(' ')===w.join(' '),q)}};
-$('go').onclick=()=>{if(!L)return;if(L.end)return close();if(!L.done)return L.check?.();L.check=null;L.i++;step()};
-const end=()=>{const p=Math.round(100*L.ok/Math.max(1,L.all));if(L.u!==null){S.u[L.u]=Math.max(S.u[L.u]||0,p);save()}L.end=true;$('pb').style.width='100%';$('stage').innerHTML=`<div class="st"><div class="ma big">وصلنا!</div><p class="eg">جاوبت صح على ${ar(L.ok)} من ${ar(L.all)}.</p><p class="ask">${L.u!==null?'جمل المحطة دي هترجعلك في المراجعة من بكرة.':'الجمل اللي غلطت فيها هترجعلك الأول.'}</p></div>`;foot('good','','ارجع للرحلة',true)};
-const dict=()=>{const f=norm($('find').value);$('dict').innerHTML=P.units.map(u=>{const r=u.c.filter(c=>!f||norm(c[1]).includes(f)||norm(c[2]).includes(f));return r.length?`<h2 style="font-size:26px;margin-top:18px">${u.t}</h2>`+r.map(c=>`<div class="row"><button class="play" data-p="${c[0]}" aria-label="اسمع ${c[1]}">${PI}</button><div><div class="ma">${c[1]}</div><p>${c[2]}</p></div></div>`).join(''):''}).join('')||'<p>مش موجودة في الجمل دي. جرّب كلمة تانية.</p>'};
+// اليوم/دابا وما شابهها ينفع تيجي في الأول أو الآخر
+const free=x=>/^(اليوم|دابا|غدا|البارح|لبارح|عافاك)$/.test(x),canon=a=>[...a.filter(x=>!free(x)).map(root),'|',...a.filter(free).sort()].join(' ');
+L.check=()=>{const m=put.map(j=>bank[j]),ok=m.map(root).join(' ')===w.map(root).join(' ')||canon(m)===canon(w);if(rv)play(c[0]);result(c,ok,q,ok?'':`ركّبت: ${esc(m.join(' '))}`)}};
+// تشابه المكتوب مع الأصل من غير ما نحاسب على الإملا
+const flat=s=>norm(s).split(' ').map(x=>x.replace(/[اوي]/g,'').replace(/ط/g,'ت').replace(/ظ|ض|ذ/g,'د').replace(/ص/g,'س').replace(/ث/g,'ت').replace(/ه$/,'')).join('');
+const close2=(a,b)=>{a=flat(a);b=flat(b);const m=a.length,n=b.length;if(!m||!n)return 0;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const r=[i];for(let j=1;j<=n;j++)r[j]=Math.min(p[j]+1,r[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=r}return 1-p[n]/Math.max(m,n)};
+$('go').onclick=()=>{if(!L||Date.now()<lock)return;if(L.end)return L.next?L.next():close();if(!L.done)return L.check?.();L.i++;step()};
+const end=()=>{const p=Math.round(100*L.ok/Math.max(1,L.all)),miss=[...new Set(L.miss)],u=L.u;L.end=true;$('pb').style.width='100%';let t='وصلنا!',s=`جاوبت صح من أول مرة على ${ar(L.ok)} من ${ar(L.all)}.`,x='',b='ارجع',n=null;
+if(L.place){const w=L.bad??P.units.length-1;for(let i=0;i<w;i++){const id=P.units[i].id;S.u[id]=Math.max(S.u[id]||0,PASS);for(const c of P.units[i].c)if(!S.c[c[0]]&&!easy(c))S.c[c[0]]=[4,today()+4+Math.floor(Math.random()*9),Date.now()]}save();t='مستواك اتحدد';s=w?`هتبدأ من «${P.units[w].t}». اللي قبلها اتعلّم عليه، وهيرجعلك في المراجعة عشان نتأكد.`:'هنبدأ من أول محطة.';b='ابدأ';n=()=>lesson(w)}
+else if(u!==undefined){wr('hdr-les',null);const id=P.units[u].id;S.u[id]=Math.max(S.u[id]||0,p);if(!S.d.includes(today()))S.d.push(today());save();if(p>=PASS){x='المحطة عدّت.';if(P.units[u+1]){b='المحطة الجاية';n=()=>lesson(u+1)}}else{t='قربت';x=`محتاج ${ar(PASS)}٪ عشان المحطة تعدّي.`;if(miss.length){b='راجع الغلطات';n=()=>run(mix(miss).flatMap(c=>[{k:'new',c},{k:'fast',c}]),{})}}}
+$('stage').innerHTML=`<div class="st"><div class="ma big" tabindex="-1">${t}</div><p class="eg">${s}</p>${x?`<p class="ask">${x}</p>`:''}${miss.length&&!L.place?`<div class="dict" style="text-align:start"><p class="ask">اللي غلطت فيه:</p>${miss.slice(0,8).map(row).join('')}</div>`:''}</div>`;L.next=n;foot('good','',b,true);$('go').focus()};
+const row=c=>`<div class="row"><button class="play" data-p="${c[0]}" aria-label="اسمع ${c[1]}">${PI}</button><div><div class="ma">${c[1]}</div><p>${c[2]}</p></div></div>`;
+const dict=()=>{const f=norm($('find').value);$('dict').innerHTML=P.units.map(u=>{const r=u.c.filter(c=>!f||norm(c[1]).includes(f)||norm(c[2]).includes(f));return r.length?`<h2 style="font-size:26px;margin-top:18px">${u.t}</h2>`+r.map(row).join(''):''}).join('')||'<p>مش موجودة في الجمل دي. جرّب كلمة تانية.</p>'};
 $('find').oninput=dict;
+// مواقف: سمعت كذا، ترد بإيه؟ [الكلام، الرد الصح، ردود غلط]
+const SCN=[['التاكسي','السواق بيكلمك',[['فين بغيتي تمشي؟','بغيت نمشي للدار','هادي السبعة ونص|شبعت'],['تلفت الطريق ديالي','سير نيشان','كرشي|ختي طبيبة|غالي بزاف'],['واش بعيدة على هنا؟','ماشي قريب','فقت بكري|سميتي العربي'],['شحال في الساعة؟','هادي السبعة ونص','خمسة|بغيت نشري هدا|ها هي الوالدة']]],
+['عند صاحبك','صاحبك بيقولك',[['واش بغيتي قهوة بالسكار؟','بغيت اتاي بلا سكر','حل الباب|عرس خويا'],['باش تعشيتي؟','ما كليت تا حاجة','كنت تما|الويفي خاسر'],['فين نقدرو ناكلو؟','كاينة واحد الريسطو لهيه، ولكن مكنضنش زوينة','انا مخايفش|نسيت الباليزة'],['بغيتي تجي معايا؟','واخا','بشحال هدا؟|هي كبر مني']]],
+['في الشغل','زميلك بيسألك',[['واش انت خدام اليوم؟','انا مشغول شوية دابا','جاني البرد|الخضرة غالية'],['واش وصلك الإيميل ديالي؟','الويفي خاسر','مبروك|شعل الضو'],['شكون كان في الاجتماع، واش كلشي تصرف مزيان؟','الاجتماع داز مزيان','شبعت|دور على ليمن'],['امتى كتخرج من الخدمة؟','كنخدم النهار كامل','هادشي مالح|ختي غاتزوج']]],
+['تعبان','بيطمنوا عليك',[['واش انت لاباس؟','انا مريض','غدا العيد|سير نيشان'],['فين كيضرك؟','ضارني راسي','كنت تما|بغيت نشري هدا'],['شنو قال لك الطبيب؟','خاصك تشرب بزاف د الما','عندك الزهر|مشات عليا الطيارة'],['مالك ما كتهضرش؟','كنحس براسي عيان','الباب مفتوح|عندي مشروع ديالي']]],
+['مع الصحاب','صاحبك بيسأل',[['شكون نتا؟','سميتي العربي','غالي بزاف|الضو مقطوع'],['فين كنتي؟','مشيت ل السوق','تيليفوني ديشارجا|خويا الصغير كيقرا'],['اش درتي البارح؟','شفت خوك البارح','غادي نمشيو للمدينة غدا|فيا العطش'],['علاش ماكاتجاوبش على التليفون؟','تيليفوني ديشارجا','هادشي بنين|عندي جوج خواتات']]]];
+const byT=t=>ALL.find(c=>norm(c[1])===norm(t));
+$('scn').innerHTML=SCN.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
+$('scn').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const s=SCN[+b.dataset.i];run(s[2].map(([p,a,w])=>{const c=byT(p),r=byT(a);return c&&r&&{k:'say',w:s[1],c,a:r,o:[r,...w.split('|').map(byT).filter(Boolean)]}}).filter(Boolean),{})};
+const setHard=v=>{hard=v;$('hard').setAttribute('aria-checked',v);$('hardt').textContent=v?'شغال: بتكتب بإيدك، الصوت أسرع، ومرتين سمع بس.':'مقفول: بتركّب الجمل، وفيه زرار «بالراحة».'};
+$('hard').onclick=()=>{setHard(!hard);wr('hdr-hard',hard)};setHard(!!rd('hdr-hard'));
 const show=v=>{view=v;for(const x of['home','review','chat','dict'])$('v-'+x).hidden=x!==v;for(const b of $('nav').children)b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')};
 if(!window.claude?.use)$('nav').querySelector('[data-v=chat]').hidden=true;
-$('nav').onclick=e=>{const b=e.target.closest('[data-v]');if(b){au.pause();show(b.dataset.v);scrollTo(0,0)}};
-// الدردشة
+$('nav').onclick=e=>{const b=e.target.closest('[data-v]');if(b){want++;au.pause();show(b.dataset.v);scrollTo(0,0)}};
 const SC=[['سواق التاكسي','سواق طاكسي صغير في كازا، بيركّب الزبون من محطة القطر','السلام عليكم! فين غادي أ خويا؟','السلام عليكم! رايح فين يا أخويا؟'],['في السوق','بياع جلابيات في درب السلطان، بيحب الفصال والهزار','مرحبا بيك! شنو بغيتي أ سيدي؟','أهلًا بيك! عايز إيه يا سيدي؟'],['في القهوة','جرسون في قهوة في المعاريف','صباح الخير! شنو تشرب؟','صباح الخير! تشرب إيه؟'],['زميل شغل','زميلة في شركة في كازا، بتتكلم عن اجتماع بكرة','لاباس؟ واش واجد للاجتماع ديال غدا؟','كويس؟ إنت جاهز لاجتماع بكرة؟']];
 let H=[],cur=null,wait=false;
 const bub=(cls,t,s)=>{const d=document.createElement('div');d.className=cls;d.textContent=t;if(s){const m=document.createElement('small');m.textContent=s;d.append(m)}$('log').append(d);d.scrollIntoView({block:'nearest'});return d};
@@ -143,15 +192,16 @@ const r=await ask.json(`أنت ${cur[1]}. بتدردش مع مصري بيتعل�
 if(!r||typeof r.reply!=='string')throw{code:'bad'};w.remove();if(r.fix)bub('fix',String(r.fix),String(r.why||''));bub('',r.reply,String(r.eg||''));H.push(['المتعلم',String(r.fix||t)],['هو',r.reply])}
 catch(x){w.remove();mine.remove();$('msg').value=t;bub('',x?.code==='none'||x?.code==='not_granted'?'الدردشة محتاجة إذنك إنها تستعمل Claude. افتح الصفحة من حسابك ووافق لما يسألك.':'الرد ما وصلش. ابعت تاني بعد شوية.')}
 wait=false;$('send').disabled=false;$('msg').focus()};
+
 addEventListener('keydown',e=>{if(e.key==='Escape'&&L)close()});
-const boot=async()=>{merge(local());try{const r=await fetch('ma.json?v=3');if(!r.ok)throw 0;P=await r.json();ALL=P.units.flatMap(u=>u.c);home();dict();getPack().catch(()=>{});cloud()}catch{$('cont').textContent='التحميل وقف. دوس وحاول تاني';$('cont').onclick=boot}};
+const boot=async()=>{merge(rd(KEY));try{const r=await fetch('ma.json?v=5');if(!r.ok)throw 0;P=await r.json();ALL=P.units.flatMap(u=>u.c);home();dict();getPack().catch(()=>{});cloud()}catch{$('cont').textContent='التحميل وقف. دوس وحاول تاني';$('cont').onclick=boot}};
 $('cont').textContent='بنحمّل الجمل…';show('home');
-// التثبيت والشغل من غير نت: في اللينك العام بس
 if(!window.claude?.use&&location.protocol==='https:'||location.hostname==='localhost'){
 for(const[rel,href]of[['manifest','manifest.webmanifest'],['apple-touch-icon','icon-180.png'],['icon','icon-192.png']]){const l=document.createElement('link');l.rel=rel;l.href=href;document.head.append(l)}
 navigator.serviceWorker?.register('sw.js').catch(()=>{});let ev=null;const ios=/iPhone|iPad/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1,inApp=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;$('inst').hidden=false});addEventListener('appinstalled',()=>$('inst').hidden=true);if(ios&&!inApp)$('inst').hidden=false;
-$('inst').onclick=()=>{if(ev){ev.prompt();ev=null;$('inst').hidden=true}else{$('insttxt').textContent='افتح الصفحة في Safari، دوس زرار المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية».';$('insttxt').hidden=false}}}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;$('inst').hidden=false});addEventListener('appinstalled',()=>$('inst').hidden=true);navigator.storage?.persist?.().catch?.(()=>{});if(!inApp&&(ios||/Android/.test(navigator.userAgent)))$('inst').hidden=false;
+$('inst').onclick=()=>{if(ev){ev.prompt();ev=null;$('inst').hidden=true}else{$('insttxt').textContent=ios?'افتح الصفحة في Safari، دوس زرار المشاركة، وبعدين «إضافة إلى الشاشة الرئيسية». نزّله قبل ما تبدأ، عشان تقدّمك يتحفظ جواه.':'افتح قايمة المتصفح (⋮) ودوس «إضافة إلى الشاشة الرئيسية» أو «تثبيت التطبيق».';$('insttxt').hidden=false}}}
+
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,view}));const start=d=>{if(d?.S)merge(d.S);if(d?.view)show(d.view);boot()};hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
